@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+package-lock.json
+
+# env
+.env
+
+# build outputs
+dist/
+build/
+
+# logs
+npm-debug.log*
+yarn-error.log*
